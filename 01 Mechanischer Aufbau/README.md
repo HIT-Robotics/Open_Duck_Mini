@@ -1,7 +1,9 @@
 # Mechanischer Aufbau des Open Duck Mini v2
 
 ## Mechanischer Zusammenbau
+
 <p align="justify">
+
 Der mechanische Zusammenbau begann mit der Montage der Füße. Dazu wurden die Taster in die vorgesehenen Aufnahmen eingesetzt und so positioniert, dass sie beim Aufsetzen des jeweiligen Fußes zuverlässig betätigt werden.
 
 <img width="260" height="285" alt="Fuesse" src="https://github.com/user-attachments/assets/df9ca1f3-8dd0-439e-a45d-a1125758ab5f" />
