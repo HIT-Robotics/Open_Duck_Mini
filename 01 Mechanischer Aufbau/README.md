@@ -1,3 +1,4 @@
+<img width="211" height="187" alt="Fuesse" src="https://github.com/user-attachments/assets/df9ca1f3-8dd0-439e-a45d-a1125758ab5f" />
 # Mechanischer Aufbau des Open Duck Mini v2
 
 ## Mechanischer Zusammenbau
