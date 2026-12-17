@@ -1,4 +1,10 @@
 <img width="211" height="187" alt="Fuesse" src="https://github.com/user-attachments/assets/7bcc46c0-c734-4fac-bbc7-79b3a5972f63" />
+<img width="553" height="737" alt="Duck" src="https://github.com/user-attachments/assets/a46bd3d6-2306-4bbe-8ebc-8c0ce97b195e" />
+<img width="191" height="215" alt="Eigenkonstruktion2" src="https://github.com/user-attachments/assets/f84f599f-8e56-4d87-b79a-ccf4c6137884" />
+<img width="537" height="491" alt="Eigenkonstruktion1" src="https://github.com/user-attachments/assets/d59c4bed-d213-4eb9-8556-c0a0af85abf9" />
+<img width="193" height="257" alt="Rumpf2" src="https://github.com/user-attachments/assets/9d80369c-8093-4ee8-be5b-0cd407b319ce" />
+<img width="184" height="189" alt="Rumpf1" src="https://github.com/user-attachments/assets/80cd4b4b-d108-425b-9853-a755b6e25a55" />
+
 # Mechanischer Aufbau des Open Duck Mini v2
 
 ## Mechanischer Zusammenbau
