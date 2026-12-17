@@ -28,7 +28,7 @@ def summarize(rows):
                 steady_vy_m_s=float(np.mean([r['vy_local'] for r in steady])) if steady else None,
                 max_tilt_deg=max(max(abs(r['roll_deg']),abs(r['pitch_deg'])) for r in moving),
                 forward_reward_sum=float(sum(r['reward'] for r in moving)))
-
+#test
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
