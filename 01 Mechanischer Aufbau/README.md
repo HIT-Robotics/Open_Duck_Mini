@@ -1,10 +1,10 @@
 # Mechanischer Aufbau des Open Duck Mini v2
 
 ## Mechanischer Zusammenbau
-
+<p align="justify">
 Der mechanische Zusammenbau begann mit der Montage der Füße. Dazu wurden die Taster in die vorgesehenen Aufnahmen eingesetzt und so positioniert, dass sie beim Aufsetzen des jeweiligen Fußes zuverlässig betätigt werden.
 
-<img width="211" height="187" alt="Fuesse" src="https://github.com/user-attachments/assets/df9ca1f3-8dd0-439e-a45d-a1125758ab5f" />
+<img width="260" height="285" alt="Fuesse" src="https://github.com/user-attachments/assets/df9ca1f3-8dd0-439e-a45d-a1125758ab5f" />
 
 Anschließend wurden die Kniegelenke montiert und die Gewindeeinsätze in die 3D-gedruckten Verbindungsstreben eingeschmolzen. Die Temperatur des Lötkolbens lag dabei im empfohlenen Bereich von 200 bis 250 °C. Bei den ersten Versuchen erleichterte eine Temperatur am unteren Ende dieses Bereichs die Kontrolle der Einsetztiefe. Danach wurden Hüfte und Körper zusammengebaut. Die in der Hüfte eingesetzten Lager ermöglichen eine reibungsarme Drehbewegung der Beine.
 
@@ -29,4 +29,6 @@ Die untere Kopfabdeckung, die zur Fixierung der innenliegenden Kabel dient, lie�
 ## Wartungs- und Montageständer
 
 Ergänzend wurde ein Ständer anhand verfügbarer Konstruktionsdateien im 3D-Druck gefertigt und mit Schrauben und Gewindeeinsätzen montiert. Der Ständer dient zur Aufbewahrung des Roboters und als Halterung bei Wartungsarbeiten. Zwei Positionierungsstifte sorgen dafür, dass der Roboter auf dem Ständer eindeutig ausgerichtet werden kann.
+
 <img width="553" height="737" alt="Duck" src="https://github.com/user-attachments/assets/53de15fa-1644-4a28-b5ad-447f8d78e4f4" />
+</p>
